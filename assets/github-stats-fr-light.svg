@@ -21,7 +21,7 @@
 
   <text x="40" y="58" fill="#1f2328" font-size="26" font-weight="700" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">Statistiques GitHub</text>
   <text x="40" y="84" fill="#59636e" font-size="14" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">11 publics · 2 privés · 5 repos dans 3 organisations · 7 followers · 0 reviews</text>
-  <text x="960" y="58" fill="#59636e" font-size="12" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">Mis à jour le 6 décembre 2026</text>
+  <text x="960" y="58" fill="#59636e" font-size="12" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">Mis à jour le 7 décembre 2026</text>
 
   
     <g class="fade" style="animation-delay:0.00s">
@@ -39,7 +39,7 @@
     <g class="fade" style="animation-delay:0.16s">
       <rect x="328" y="118" width="132" height="88" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
       <text x="344" y="146" fill="#59636e" font-size="12" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">Pull Requests</text>
-      <text x="344" y="184" fill="#1f2328" font-size="28" font-weight="700" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">219</text>
+      <text x="344" y="184" fill="#1f2328" font-size="28" font-weight="700" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">222</text>
       <text x="444" y="184" fill="#1565c0" font-size="16" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">⇄</text>
     </g>
     <g class="fade" style="animation-delay:0.24s">
@@ -63,7 +63,7 @@
     <g class="fade" style="animation-delay:0.48s">
       <rect x="328" y="218" width="132" height="88" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
       <text x="344" y="246" fill="#59636e" font-size="12" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">Streak actuel</text>
-      <text x="344" y="284" fill="#1f2328" font-size="28" font-weight="700" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">0 j</text>
+      <text x="344" y="284" fill="#1f2328" font-size="28" font-weight="700" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">1 j</text>
       <text x="444" y="284" fill="#1565c0" font-size="16" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">↯</text>
     </g>
     <g class="fade" style="animation-delay:0.56s">
@@ -75,7 +75,7 @@
 
   <text x="640" y="132" fill="#59636e" font-size="12" letter-spacing="1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">LANGAGES LES PLUS UTILISÉS</text>
   <rect x="640" y="146" width="320" height="12" rx="6" fill="#e6e9ec"/>
-  <g clip-path="url(#bar)"><rect x="640" y="146" width="293.3478318394694" height="12" fill="#3178c6"/><rect x="933.3478318394693" y="146" width="9.336966530412848" height="12" fill="#7355dd"/><rect x="942.6847983698822" y="146" width="6.2231587923887135" height="12" fill="#f1e05a"/><rect x="948.9079571622709" y="146" width="4.15131512342389" height="12" fill="#222c37"/><rect x="953.0592722856948" y="146" width="1.3629309980025273" height="12" fill="#b07219"/><rect x="954.4222032836974" y="146" width="5.5777967163026005" height="12" fill="#6e7681"/></g>
+  <g clip-path="url(#bar)"><rect x="640" y="146" width="293.4215687099342" height="12" fill="#3178c6"/><rect x="933.4215687099343" y="146" width="9.3111345347778" height="12" fill="#7355dd"/><rect x="942.732703244712" y="146" width="6.2059415719737565" height="12" fill="#f1e05a"/><rect x="948.9386448166858" y="146" width="4.139829942043118" height="12" fill="#222c37"/><rect x="953.0784747587288" y="146" width="1.3591602628845858" height="12" fill="#b07219"/><rect x="954.4376350216135" y="146" width="5.56236497838654" height="12" fill="#6e7681"/></g>
   
       <g class="fade" style="animation-delay:0.30s">
         <circle cx="646" cy="191" r="6" fill="#3178c6"/>
@@ -110,7 +110,7 @@
 
   <text x="40" y="348" fill="#59636e" font-size="12" letter-spacing="1" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">ACTIVITÉ — 52 DERNIÈRES SEMAINES</text>
   <line x1="40" y1="430" x2="960" y2="430" stroke="#d0d7de"/>
-  <path d="M40.0,424.2 L58.0,427.8 L76.1,427.1 L94.1,422.7 L112.2,408.1 L130.2,429.3 L148.2,424.2 L166.3,420.5 L184.3,427.1 L202.4,420.5 L220.4,411.7 L238.4,417.6 L256.5,422.0 L274.5,416.1 L292.5,429.3 L310.6,418.3 L328.6,422.7 L346.7,421.2 L364.7,427.8 L382.7,422.0 L400.8,424.2 L418.8,419.0 L436.9,421.2 L454.9,428.5 L472.9,429.3 L491.0,390.5 L509.0,378.8 L527.1,419.0 L545.1,421.2 L563.1,408.8 L581.2,408.8 L599.2,415.4 L617.3,404.4 L635.3,416.8 L653.3,397.8 L671.4,405.9 L689.4,406.6 L707.5,362.0 L725.5,411.0 L743.5,427.1 L761.6,390.5 L779.6,423.4 L797.6,408.1 L815.7,397.1 L833.7,422.0 L851.8,427.8 L869.8,427.1 L887.8,406.6 L905.9,401.5 L923.9,383.9 L942.0,410.3 L960.0,430.0 L960,430 L40,430 Z" fill="url(#area)" class="fade" style="animation-delay:.6s"/>
-  <path d="M40.0,424.2 L58.0,427.8 L76.1,427.1 L94.1,422.7 L112.2,408.1 L130.2,429.3 L148.2,424.2 L166.3,420.5 L184.3,427.1 L202.4,420.5 L220.4,411.7 L238.4,417.6 L256.5,422.0 L274.5,416.1 L292.5,429.3 L310.6,418.3 L328.6,422.7 L346.7,421.2 L364.7,427.8 L382.7,422.0 L400.8,424.2 L418.8,419.0 L436.9,421.2 L454.9,428.5 L472.9,429.3 L491.0,390.5 L509.0,378.8 L527.1,419.0 L545.1,421.2 L563.1,408.8 L581.2,408.8 L599.2,415.4 L617.3,404.4 L635.3,416.8 L653.3,397.8 L671.4,405.9 L689.4,406.6 L707.5,362.0 L725.5,411.0 L743.5,427.1 L761.6,390.5 L779.6,423.4 L797.6,408.1 L815.7,397.1 L833.7,422.0 L851.8,427.8 L869.8,427.1 L887.8,406.6 L905.9,401.5 L923.9,383.9 L942.0,410.3 L960.0,430.0" fill="none" stroke="#1565c0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" class="draw"/>
+  <path d="M40.0,424.2 L58.0,427.8 L76.1,427.1 L94.1,422.7 L112.2,408.1 L130.2,429.3 L148.2,424.2 L166.3,420.5 L184.3,427.1 L202.4,420.5 L220.4,411.7 L238.4,417.6 L256.5,422.0 L274.5,416.1 L292.5,429.3 L310.6,418.3 L328.6,422.7 L346.7,421.2 L364.7,427.8 L382.7,422.0 L400.8,424.2 L418.8,419.0 L436.9,421.2 L454.9,428.5 L472.9,429.3 L491.0,390.5 L509.0,378.8 L527.1,419.0 L545.1,421.2 L563.1,408.8 L581.2,408.8 L599.2,415.4 L617.3,404.4 L635.3,416.8 L653.3,397.8 L671.4,405.9 L689.4,406.6 L707.5,362.0 L725.5,411.0 L743.5,427.1 L761.6,390.5 L779.6,423.4 L797.6,408.1 L815.7,397.1 L833.7,422.0 L851.8,427.8 L869.8,427.1 L887.8,406.6 L905.9,401.5 L923.9,383.9 L942.0,410.3 L960.0,425.6 L960,430 L40,430 Z" fill="url(#area)" class="fade" style="animation-delay:.6s"/>
+  <path d="M40.0,424.2 L58.0,427.8 L76.1,427.1 L94.1,422.7 L112.2,408.1 L130.2,429.3 L148.2,424.2 L166.3,420.5 L184.3,427.1 L202.4,420.5 L220.4,411.7 L238.4,417.6 L256.5,422.0 L274.5,416.1 L292.5,429.3 L310.6,418.3 L328.6,422.7 L346.7,421.2 L364.7,427.8 L382.7,422.0 L400.8,424.2 L418.8,419.0 L436.9,421.2 L454.9,428.5 L472.9,429.3 L491.0,390.5 L509.0,378.8 L527.1,419.0 L545.1,421.2 L563.1,408.8 L581.2,408.8 L599.2,415.4 L617.3,404.4 L635.3,416.8 L653.3,397.8 L671.4,405.9 L689.4,406.6 L707.5,362.0 L725.5,411.0 L743.5,427.1 L761.6,390.5 L779.6,423.4 L797.6,408.1 L815.7,397.1 L833.7,422.0 L851.8,427.8 L869.8,427.1 L887.8,406.6 L905.9,401.5 L923.9,383.9 L942.0,410.3 L960.0,425.6" fill="none" stroke="#1565c0" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" class="draw"/>
   <text x="960" y="356" fill="#59636e" font-size="11" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">max 93 / semaine</text>
 </svg>
